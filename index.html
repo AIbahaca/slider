@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Slider video</title>
+    <link rel="stylesheet" href="css/styles.css"/>
+  </head>
+  <body>
+    <section>
+      <div class="bannerVideo" id="slideShow">
+        <video
+          src="img/14885559_1920_1080_30fps.mp4"
+          autoplay
+          muted
+          loop class="active"
+          
+        ></video>
+        <video src="img/14159417_1920_1080_24fps.mp4" autoplay muted loop></video>
+        <video src="img/13328756_2560_1440_30fps.mp4" autoplay muted loop></video>
+        <video src="img/14088552_3840_2160_60fps.mp4" autoplay muted loop></video>
+      </div>
+      <div class="container">
+        <header id="navbar">
+          <a href="#" class="logo">ViajAR</a>
+          <ul>
+            <li><a href="#" class="active">Inicio</a></li>
+            <li><a href="#">Destinación</a></li>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+          <span class="menuIcon" onclick="toggleMenu()"></span>
+        </header>
+        <div class="content">
+          <div class="bannerText" id="slideShowText">
+            <div class="active">
+              <h2>Buenos Aires</h2>
+              <p>
+                Capital de Argentina. Es una ciudad moderna y cultural, famosa por el tango, sus teatros, barrios históricos como San Telmo y La Boca, y el Obelisco.
+              </p>
+            </div>
+            <div>
+              <h2>Mar del Plata</h2>
+              <p>
+                Ciudad costera sobre el océano Atlántico. Es el principal destino de playa de Argentina, famosa por sus balnearios, actividades turísticas y vida nocturna.
+              </p>
+            </div>
+            <div>
+              <h2>Córdoba</h2>
+              <p>
+                Córdoba es una ciudad histórica del centro de Argentina, destacada por sus universidades y arquitectura colonial, y está rodeada por las Sierras de Córdoba, un área natural con montañas, ríos y pueblos turísticos ideales para el descanso y la aventura.
+              </p>
+            </div>
+            <div>
+              <h2>Cataratas del Iguazú</h2>
+              <p>
+                Conjunto de grandes cascadas situadas en la provincia de Misiones. Son una de las maravillas naturales del mundo y se caracterizan por su enorme caudal y selva exuberante.
+              </p>
+            </div>
+          </div>
+        </div>
+        <ul class="controls">
+          <li onclick="prevSlide();prevSlideText();"><img src="./img/left.png" /></li>
+          <li onclick="nextSlide();nextSlideText();"><img src="./img/right.png" /></li>
+        </ul>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
